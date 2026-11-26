@@ -1,0 +1,9 @@
+{
+  "penalty": "l2",
+  "C": 0.1,
+  "random_state": 42,
+  "solver": "lbfgs",
+  "max_iter": 1000,
+  "n_features_in_": 10,
+  "_sklearn_version": "1.1.2"
+}

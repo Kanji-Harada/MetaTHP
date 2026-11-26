@@ -1,0 +1,29 @@
+{
+  "repository": "https://github.com/kuratahiroyuki/PredIL13",
+  "revision": "1f4a4dff697a92582a303f4584b6e393037bc24b",
+  "files": [
+    {
+      "path": "esm2/esm2_const.py",
+      "blob_sha": "9473f5e0c80ef6dccd5dd1beffeae4a9aad322cd",
+      "url": "https://github.com/kuratahiroyuki/PredIL13/blob/1f4a4dff697a92582a303f4584b6e393037bc24b/esm2/esm2_const.py"
+    },
+    {
+      "path": "esm2/esm2_const.sh",
+      "blob_sha": "77ef1808a8f05947589b5870e7da7cb16a8c141a",
+      "url": "https://github.com/kuratahiroyuki/PredIL13/blob/1f4a4dff697a92582a303f4584b6e393037bc24b/esm2/esm2_const.sh"
+    },
+    {
+      "path": "LICENSE.txt",
+      "blob_sha": "12dd0afcc711c3993078c020c1a9febdc5aa27de",
+      "url": "https://github.com/kuratahiroyuki/PredIL13/blob/1f4a4dff697a92582a303f4584b6e393037bc24b/LICENSE.txt"
+    }
+  ],
+  "adaptations": {
+    "model": "esm2_t6_8M_UR50D",
+    "layer": 5,
+    "seqwin": 31,
+    "tokens": 33,
+    "output_dimensions": 320,
+    "dataset": "main"
+  }
+}

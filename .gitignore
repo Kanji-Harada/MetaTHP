@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+data/result_*/
+esm2/*.pkl
+esm2/*.json
+logs/
+environment_installed.txt

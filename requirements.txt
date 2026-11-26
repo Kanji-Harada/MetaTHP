@@ -1,0 +1,16 @@
+# Suggested Python 3.10 environment, not a recovered historical environment lock.
+# Version ranges preserve APIs used by the recovered implementation.
+numpy>=1.23,<2
+pandas>=1.5,<2.1
+scipy>=1.9,<1.13
+scikit-learn>=1.2,<1.4
+torch>=1.13,<2.6
+gensim>=4.3,<5
+lightgbm>=3.3,<5
+xgboost>=1.6,<2
+matplotlib>=3.6,<4
+prettytable>=3,<4
+joblib>=1.2,<2
+sentencepiece>=0.1.99,<0.3
+fair-esm>=2.0,<3
+threadpoolctl>=3,<4
